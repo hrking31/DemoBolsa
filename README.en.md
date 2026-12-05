@@ -15,7 +15,7 @@
 
 A demo of integrating the [Twelve Data](https://twelvedata.com/) API: it shows prices and charts for four stocks without exposing the access key, and keeps working even when the API fails.
 
-[![CI](https://github.com/hrking31/Demo-Bolsa/actions/workflows/ci.yml/badge.svg)](https://github.com/hrking31/Demo-Bolsa/actions/workflows/ci.yml)
+[![CI](https://github.com/hrking31/DemoBolsa/actions/workflows/ci.yml/badge.svg)](https://github.com/hrking31/DemoBolsa/actions/workflows/ci.yml)
 
 ## Screenshots
 
@@ -67,8 +67,8 @@ React 19 · Vite · Tailwind CSS 4 · Chart.js · i18next · Cloudflare Workers 
 Requirement: Node.js 22.12 or later.
 
 ```bash
-git clone https://github.com/hrking31/Demo-Bolsa.git
-cd Demo-Bolsa
+git clone https://github.com/hrking31/DemoBolsa.git
+cd DemoBolsa
 npm install
 npm run dev      # http://localhost:5173
 ```

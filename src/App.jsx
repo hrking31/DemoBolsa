@@ -112,7 +112,7 @@ export default function App() {
             <span className="hidden sm:inline">{t("footer.delay")}</span>.
           </p>
           <a
-            href="https://github.com/hrking31/Demo-Bolsa"
+            href="https://github.com/hrking31/DemoBolsa"
             target="_blank"
             rel="noopener noreferrer"
             className="underline underline-offset-2 hover:text-ink"
