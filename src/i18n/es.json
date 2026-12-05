@@ -56,6 +56,10 @@
     "linkedin": "LinkedIn de Hernando Rey",
     "email": "Escribir a {{email}}"
   },
+  "update": {
+    "message": "Hay una versión nueva",
+    "action": "Actualizar"
+  },
   "footer": {
     "dataFrom": "Datos de",
     "delay": "; pueden tener retraso",

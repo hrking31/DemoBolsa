@@ -56,6 +56,10 @@
     "linkedin": "Hernando Rey on LinkedIn",
     "email": "Email {{email}}"
   },
+  "update": {
+    "message": "A new version is available",
+    "action": "Update"
+  },
   "footer": {
     "dataFrom": "Data from",
     "delay": "; prices may be delayed",

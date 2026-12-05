@@ -6,6 +6,7 @@ import MarketStatus from "./Components/MarketStatus/MarketStatus";
 import ThemeToggle from "./Components/ThemeToggle/ThemeToggle";
 import LanguageSwitcher from "./Components/LanguageSwitcher/LanguageSwitcher";
 import ContactLinks from "./Components/ContactLinks/ContactLinks";
+import UpdateNotice from "./Components/UpdateNotice/UpdateNotice";
 import { useTheme } from "./hooks/useTheme";
 import { isApiConfigured } from "./services/twelveData";
 import { prefersReducedMotion } from "./utils/motion";
@@ -129,6 +130,8 @@ export default function App() {
           </p>
         </div>
       </footer>
+
+      <UpdateNotice />
     </div>
   );
 }

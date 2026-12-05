@@ -50,6 +50,7 @@ A demo of integrating the [Twelve Data](https://twelvedata.com/) API: it shows p
 | 🌗 **Themes** | Light and dark |
 | 🌎 **Languages** | Spanish and English |
 | 📱 **Responsive** | Phones, tablets and computers, with keyboard navigation |
+| 📲 **Installable** | Installs as an app, opens offline and tells you when there is a new version |
 
 ## Tech stack
 

@@ -50,6 +50,7 @@ Demo de integración con la API de [Twelve Data](https://twelvedata.com/): muest
 | 🌗 **Temas** | Claro y oscuro |
 | 🌎 **Idiomas** | Español e inglés |
 | 📱 **Adaptable** | Celulares, tabletas y computadores, con navegación por teclado |
+| 📲 **Instalable** | Se instala como app, abre sin conexión y avisa cuando hay versión nueva |
 
 ## Tecnologías
 
