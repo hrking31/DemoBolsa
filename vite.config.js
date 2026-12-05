@@ -7,4 +7,6 @@ import tailwindcss from "@tailwindcss/vite";
 // desde el celular en la misma red, usar temporalmente: npm run dev -- --host
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  // Sin límite, las pruebas abren un proceso por hilo y pueden agotar la memoria.
+  test: { maxWorkers: 3 },
 });

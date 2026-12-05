@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1337 560" role="img" aria-label="Demo Bolsa">
+  <style>
+    .linea { stroke-dasharray: 1; stroke-dashoffset: 0; animation: trazo 4s ease-in-out infinite; }
+    .punto { animation: punto 4s ease-in-out infinite; }
+    @keyframes trazo { 0%, 55% { stroke-dashoffset: 0; } 56% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 0; } }
+    @keyframes punto { 0%, 55% { opacity: 1; } 56%, 92% { opacity: 0; } 100% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .linea, .punto { animation: none; } }
+  </style>
+  <rect x="20" y="80" width="400" height="400" rx="88" fill="#111a2c" stroke="#2c3d5c" stroke-width="6"/>
+  <path d="M20 180H420M20 280H420M20 380H420M120 80V480M220 80V480M320 80V480" stroke="#1f2b40" stroke-width="4"/>
+  <path class="linea" pathLength="1" d="M78 384L134 318L178 350L238 244L282 282L362 168" fill="none" stroke="#16c784" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="punto" cx="362" cy="168" r="28" fill="#16c784"/>
+  <text x="478" y="328" font-family="'Bricolage Grotesque','Segoe UI',Helvetica,Arial,sans-serif" font-size="150" font-weight="800" textLength="835" lengthAdjust="spacingAndGlyphs" fill="#e6edf6">Demo Bolsa</text>
+</svg>
