@@ -6,6 +6,7 @@ import MarketStatus from "./Components/MarketStatus/MarketStatus";
 import ThemeToggle from "./Components/ThemeToggle/ThemeToggle";
 import LanguageSwitcher from "./Components/LanguageSwitcher/LanguageSwitcher";
 import ContactLinks from "./Components/ContactLinks/ContactLinks";
+import Logo from "./Components/Logo/Logo";
 import UpdateNotice from "./Components/UpdateNotice/UpdateNotice";
 import { useTheme } from "./hooks/useTheme";
 import { isApiConfigured } from "./services/twelveData";
@@ -42,7 +43,8 @@ export default function App() {
     <div className="mx-auto flex min-h-dvh max-w-6xl flex-col px-4 pt-5 pb-2 sm:px-6 lg:pt-8">
       <header className="animate-rise">
         <div className="flex items-center justify-between gap-4">
-          <h1 className="font-display text-3xl font-extrabold tracking-tight sm:text-5xl">
+          <h1 className="flex items-center gap-2 font-display text-2xl font-extrabold tracking-tight whitespace-nowrap min-[360px]:text-3xl sm:gap-3 sm:text-5xl">
+            <Logo className="size-9 shrink-0 sm:size-14" />
             Demo Bolsa
           </h1>
           <div className="flex items-center gap-2">
