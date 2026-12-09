@@ -10,30 +10,32 @@
 <p align="center">US stock quotes at a glance.</p>
 
 <p align="center">
-  <a href="https://demobolsa-31.web.app/"><strong>Try the demo →</strong></a>
+  <a href="https://demobolsa-31.web.app/"><strong>Visit the site →</strong></a>
 </p>
 
-A demo of integrating the [Twelve Data](https://twelvedata.com/) API: it shows prices and charts for four stocks without exposing the access key, and keeps working even when the API fails.
+A web app integrated with the [Twelve Data](https://twelvedata.com/) API: it shows prices and charts for four stocks without exposing the access key, and keeps working even when the API fails.
 
 [![CI](https://github.com/hrking31/DemoBolsa/actions/workflows/ci.yml/badge.svg)](https://github.com/hrking31/DemoBolsa/actions/workflows/ci.yml)
 
 ## Screenshots
 
 <p align="center">
-  <img src="docs/capturas/pc.png" alt="Stock list and intraday chart in dark mode, on a computer" width="68%">
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="docs/capturas/movil.png" alt="Intraday chart in dark mode, on a phone" width="22%">
+  <img src="docs/capturas/pc.png" alt="Stock list and intraday chart in dark mode, on a computer" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/capturas/movil.png" alt="Intraday chart in dark mode, on a phone" width="28%">
 </p>
 
 <details>
 <summary><b>See the monthly view and light theme</b></summary>
 
 <p align="center">
-  <img src="docs/capturas/pc-mes.png" alt="Last month chart in dark mode, on a computer" width="68%">
+  <img src="docs/capturas/pc-mes.png" alt="Last month chart in dark mode, on a computer" width="100%">
 </p>
 
 <p align="center">
-  <img src="docs/capturas/pc-claro.png" alt="Intraday chart in light mode, on a computer" width="68%">
+  <img src="docs/capturas/pc-claro.png" alt="Intraday chart in light mode, on a computer" width="100%">
 </p>
 
 </details>

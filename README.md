@@ -10,30 +10,32 @@
 <p align="center">Cotizaciones de acciones de EE. UU., en un vistazo.</p>
 
 <p align="center">
-  <a href="https://demobolsa-31.web.app/"><strong>Probar la demo →</strong></a>
+  <a href="https://demobolsa-31.web.app/"><strong>Visitar el sitio →</strong></a>
 </p>
 
-Demo de integración con la API de [Twelve Data](https://twelvedata.com/): muestra precios y gráficos de cuatro acciones sin exponer la clave de acceso, y sigue funcionando aunque la API falle.
+Aplicación web integrada con la API de [Twelve Data](https://twelvedata.com/): muestra precios y gráficos de cuatro acciones sin exponer la clave de acceso, y sigue funcionando aunque la API falle.
 
 [![CI](https://github.com/hrking31/DemoBolsa/actions/workflows/ci.yml/badge.svg)](https://github.com/hrking31/DemoBolsa/actions/workflows/ci.yml)
 
 ## Capturas
 
 <p align="center">
-  <img src="docs/capturas/pc.png" alt="Lista de acciones y gráfico del día en tema oscuro, en un computador" width="68%">
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="docs/capturas/movil.png" alt="Gráfico del día en tema oscuro, en un celular" width="22%">
+  <img src="docs/capturas/pc.png" alt="Lista de acciones y gráfico del día en tema oscuro, en un computador" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/capturas/movil.png" alt="Gráfico del día en tema oscuro, en un celular" width="28%">
 </p>
 
 <details>
 <summary><b>Ver capturas de la vista mensual y el tema claro</b></summary>
 
 <p align="center">
-  <img src="docs/capturas/pc-mes.png" alt="Gráfico del último mes en tema oscuro, en un computador" width="68%">
+  <img src="docs/capturas/pc-mes.png" alt="Gráfico del último mes en tema oscuro, en un computador" width="100%">
 </p>
 
 <p align="center">
-  <img src="docs/capturas/pc-claro.png" alt="Gráfico del día en tema claro, en un computador" width="68%">
+  <img src="docs/capturas/pc-claro.png" alt="Gráfico del día en tema claro, en un computador" width="100%">
 </p>
 
 </details>
