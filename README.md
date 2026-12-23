@@ -56,7 +56,7 @@ Aplicación web integrada con la API de [Twelve Data](https://twelvedata.com/): 
 
 ## Tecnologías
 
-React 19 · Vite · Tailwind CSS 4 · Chart.js · i18next · Cloudflare Workers · Vitest · Testing Library · GitHub Actions · Firebase Hosting
+JavaScript · React 19 · Vite · Tailwind CSS 4 · Chart.js · i18next · Cloudflare Workers · Vitest · Testing Library · GitHub Actions · Firebase Hosting
 
 ## Cómo funciona
 
